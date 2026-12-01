@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+checkpoints/
+hotpotqa_*_sample.json
+results_10_datasets/checkpoints/data_*.json
